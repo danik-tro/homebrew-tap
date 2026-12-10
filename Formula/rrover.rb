@@ -5,23 +5,23 @@ class Rrover < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.0/rrover-v0.1.0-macos-arm64.tar.gz"
-      sha256 "45a629c5b5cc98a3a5a3a324ed1d76fa6c43d5f0ebcf9a51576ecb1698a1237b"
+      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.1/rrover-v0.1.1-macos-arm64.tar.gz"
+      sha256 "9e61af0d79d0e5a4916aad813368d715d2896c15faf9b826c928dc02bbf5f512"
     end
     on_intel do
-      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.0/rrover-v0.1.0-macos-x86_64.tar.gz"
-      sha256 "b7219b1f67e8eb555b83a62132e610d4a6b14b0d8af21b94608a2a35cc3a5aae"
+      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.1/rrover-v0.1.1-macos-x86_64.tar.gz"
+      sha256 "9db46d0162ec1f9080293648c0d2f4502f2dd33e2d9bd1d55b5712627421d075"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.0/rrover-v0.1.0-linux-arm64-musl.tar.gz"
-      sha256 "246950538ab9737b37c31f21e55d2571c99918563f4c94388f58a6661589c2bc"
+      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.1/rrover-v0.1.1-linux-arm64-musl.tar.gz"
+      sha256 "78432b3830e8ac403f90f9d8f5411b44c0cd193e4691b50860c20613cf13b08a"
     end
     on_intel do
-      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.0/rrover-v0.1.0-linux-x86_64-musl.tar.gz"
-      sha256 "3efc67bf9786a092483880212b0b732d7705e2d2a66b6e5f5511211d5e15eed8"
+      url "https://github.com/danik-tro/redis-rover/releases/download/v0.1.1/rrover-v0.1.1-linux-x86_64-musl.tar.gz"
+      sha256 "ee96b1e7dad989a631fe9700881365e09bd58e4d8c9be4f4f8f99ae27f933691"
     end
   end
 
